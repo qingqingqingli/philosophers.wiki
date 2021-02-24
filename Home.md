@@ -1,14 +1,14 @@
 ## Table of contents
-- [Program parameters]()
-- [Process threading]()
-- [Thread]()
-- [Mutex]()
-- [Condition variable]()
-- [Synchronizing on threads exiting]()
-- [Detaching a thread]()
-- [Semaphore]()
-- [Differences between mutex and semaphore]()
-- [Resources]()
+- [Program parameters](https://github.com/qingqingqingli/philosophers/wiki#program-parameters)
+- [Process threading](https://github.com/qingqingqingli/philosophers/wiki#process-threading)
+- [Thread](https://github.com/qingqingqingli/philosophers/wiki#thread)
+- [Mutex](https://github.com/qingqingqingli/philosophers/wiki#mutex)
+- [Condition variable](https://github.com/qingqingqingli/philosophers/wiki#condition-variable)
+- [Synchronizing on threads exiting](https://github.com/qingqingqingli/philosophers/wiki#synchronizing-on-threads-exiting)
+- [Detaching a thread](https://github.com/qingqingqingli/philosophers/wiki#detaching-a-thread)
+- [Semaphore](https://github.com/qingqingqingli/philosophers/wiki#semaphore)
+- [Differences between mutex and semaphore](https://github.com/qingqingqingli/philosophers/wiki#differences-between-mutex-and-semaphore)
+- [Resources](https://github.com/qingqingqingli/philosophers/wiki#resources)
 
 ### Program parameters
 
